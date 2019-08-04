@@ -1,0 +1,4 @@
+Better Animals Plus - Wiki
+<div>
+<a href="https://minecraft.curseforge.com/projects/betteranimalsplus"><img src="http://cf.way2muchnoise.eu/full_303557_downloads.svg" alt="CurseForge" /></a> <a href="https://minecraft.curseforge.com/projects/betteranimalsplus/files"><img src="http://cf.way2muchnoise.eu/versions/for%20Minecraft_303557_all.svg" alt="CurseForge" /></a></p> <a href="https://minecraft.curseforge.com/projects/betteranimalsplus/relations/dependents"> <img src="http://cf.way2muchnoise.eu/packs/full_303557_in_modpacks.svg" alt="CurseForge"></a> <a href="https://discord.gg/qjhznSF"> <img src="https://img.shields.io/discord/494803762087591947.svg?logo=discord" alt="Discord"></a>
+</div>
