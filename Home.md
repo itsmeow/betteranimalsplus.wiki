@@ -10,5 +10,5 @@ Better Animals Plus is envisioned as a companion mod to Better Animals, but can 
 
 ## Content
 * [Entities](https://github.com/itsmeow/betteranimalsplus/wiki/Entities)
-* Blocks
-* Items
+* [Blocks](https://github.com/itsmeow/betteranimalsplus/wiki/Blocks)
+* [Items](https://github.com/itsmeow/betteranimalsplus/wiki/Items)
