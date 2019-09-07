@@ -22,3 +22,4 @@
 * Coyote
 * Feral Wolf
 * Boar
+* Shark
