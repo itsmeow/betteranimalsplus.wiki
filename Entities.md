@@ -1,4 +1,4 @@
-# **Peaceful Animals**
+# **Peacefuls**
 * Deer
 * Lammergeier
 * Pheasant
@@ -8,7 +8,7 @@
 * Nautilus
 * Horseshoe Crab
 
-# **Neutral Animals**
+# **Neutrals**
 * Black Bear
 * Kermode Bear
 * Fox
@@ -17,9 +17,12 @@
 * Badger
 * Crab
 
-# **Hostile Animals**
+# **Hostiles**
 * Brown/Grizzly Bear
 * Coyote
 * Feral Wolf
 * Boar
+* Tarantula
+* Hirschgeist
+* Lamprey
 * Shark
